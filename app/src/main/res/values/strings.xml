@@ -1,5 +1,7 @@
 <resources>
     <string name="header_title">Tech Week 2026 Registration</string>
+    <string name="name_label">Full Name: </string>
+    <string name="name_txt">Juan Dela Cruz</string>
     <string name="email_ad">Student Email Address: </string>
     <string name="edit_txt">example@email.com</string>
     <string name="reg_btn">Register</string>

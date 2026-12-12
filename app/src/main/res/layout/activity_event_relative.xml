@@ -12,11 +12,30 @@
         android:textSize="24sp"
         android:textStyle="bold" />
 
-<TextView
-        android:id="@+id/email_ad"
+    <TextView
+        android:id="@+id/name_label"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_below="@id/header_title"
+        android:layout_marginTop="12dp"
+        android:labelFor="@+id/name_txt"
+        android:text="@string/name_label"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/name_txt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/name_label"
+        android:hint="@string/name_txt"
+        android:inputType="textPersonName"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/email_ad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/name_txt"
         android:layout_marginTop="12dp"
         android:labelFor="@+id/edit_txt"
         android:text="@string/email_ad"
